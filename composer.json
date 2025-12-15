@@ -1,0 +1,24 @@
+{
+    "name": "michel/options-resolver",
+    "description": "Strict, Fluent, and Type-Safe Option Validation for PHP.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "F. Michel"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Michel\\Resolver\\": "src",
+            "Test\\Michel\\Resolver\\": "tests"
+        }
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "michel/unitester": "^1.0.0"
+    }
+}
